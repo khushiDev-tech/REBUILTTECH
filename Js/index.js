@@ -559,40 +559,49 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const testimonials = [
     {
-      name: "Michael Anderson",
-      role: "Homeowner",
-      location: "Gujarat, India",
-      image: "img/Rebuilt Techz Logo.png",
+      name: "Anup Acharya",
+      role: "Customer",
+      location: "Google review",
+      image: "img/user.jpg",
       rating: 5,
       review:
-        "Rebuilt Techz did an excellent job rewiring our entire home. The team was professional, on time, and kept everything clean. Highly recommended!"
+        "The best service provider in town with reliable services. The team resolved one issue with my AC of continuous water drops which no other vendor was able to resolve, even the Urban Company manpower didn't have any resolution to the same. It was so irritating to call vendors and get the issue checked again and again. Team Rebuilt Techz resolved all the issues in no time and serviced my AC to be like new. I recommend the team for home or any industrial work."
     },
     {
-      name: "Jessica Martinez",
-      role: "Office Manager",
-      location: "Ajmer, India",
-      image: "img/Rebuilt Techz Logo.png",
+      name: "Subhash Choudhary",
+      role: "Customer",
+      location: "Google review",
+      image: "img/user.jpg",
       rating: 5,
       review:
-        "We hired Rebuilt Techz for our office electrical upgrades. Great communication, fair pricing, and the work was completed exactly on schedule."
+        "Fully dedicated and hard working team. They do work with honesty and on time, with good quality and excellence. Rebuilt Techz is the name of trust."
     },
     {
-      name: "David Thompson",
-      role: "Business Owner",
-      location: "Jaipur, India",
-      image: "img/Rebuilt Techz Logo.png",
+      name: "Pradeep Kumar",
+      role: "Customer",
+      location: "Google review",
+      image: "img/user.jpg",
       rating: 5,
       review:
-        "From the first call to the final inspection, everything was smooth and stress-free. The team is skilled, reliable, and truly cares about customer satisfaction."
+        "The best thing was the quick response and excellent work by the team. Special thanks to Monu. I would recommend them for the way the job was handled."
     },
     {
-      name: "Robert Wilson",
-      role: "Facility Manager",
-      location: "Udaipur, India",
-      image: "img/Rebuilt Techz Logo.png",
+      name: "Ravi Yadav",
+      role: "Customer",
+      location: "Google review",
+      image: "img/user.jpg",
       rating: 5,
       review:
-        "The team handled our electrical maintenance professionally and explained every step clearly. The overall service was efficient and reliable."
+        "Excellent service and a very dedicated team. Really appreciate their professionalism, support, and commitment to customer satisfaction. Keep up the great work!"
+    },
+    {
+      name: "Sachin Meena",
+      role: "Customer",
+      location: "Google review",
+      image: "img/user.jpg",
+      rating: 5,
+      review:
+        "Wonderful experience with Rebuilt Techz. The team is professional, hardworking, and committed to delivering quality service. Highly recommended!"
     }
   ];
 
@@ -617,7 +626,7 @@ document.addEventListener("DOMContentLoaded", () => {
       icon: "fa-solid fa-calendar-check"
     },
     {
-      value: "90%",
+      value: "100%",
       label: "Client Satisfaction",
       icon: "fa-solid fa-handshake"
     }

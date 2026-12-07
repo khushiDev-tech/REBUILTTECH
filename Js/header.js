@@ -70,12 +70,6 @@ document.addEventListener("DOMContentLoaded", function () {
               <small>Quick Support</small>
             </span>
           </a>
-
-          <a href="contact.html" class="quote-btn">
-            <i class="fa-regular fa-file-lines"></i>
-            <span>Get a Free Quote</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
         </div>
 
         <button class="menu-toggle" id="menuToggle"
