@@ -58,7 +58,9 @@ main > :is(.about-reference-hero, .services-hero, .project-hero, .blog-hero, .co
   display: flex;
   align-items: center;
   color: #fff;
-  background: linear-gradient(90deg, #031827 0%, #031827 48%, rgba(3, 24, 39, 0.96) 55%, rgba(3, 24, 39, 0.25) 72%), url("../img/about-hero.png") center / cover no-repeat;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.55) 0%, rgba(0, 0, 0, 0.42) 42%, rgba(0, 0, 0, 0.34) 100%),
+    url("../img/Electrical%20Corridor%20Technician%20in%20Branded%20Workwear.png") center 42% / cover no-repeat;
 }
 
 .about-reference-hero .about-hero-container {
