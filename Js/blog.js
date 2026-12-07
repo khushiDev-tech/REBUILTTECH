@@ -134,17 +134,7 @@ document.addEventListener("DOMContentLoaded", () => {
       });
 
 
-      /* DATE BADGE */
-
-      const date = document.createElement("span");
-
-      date.className = "latest-blog-date";
-
-      date.textContent = blog.date;
-
-
       imageWrapper.appendChild(image);
-      imageWrapper.appendChild(date);
 
 
       /* CONTENT WRAPPER */

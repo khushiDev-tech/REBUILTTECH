@@ -23,8 +23,6 @@ document.addEventListener("DOMContentLoaded", () => {
       document.getElementById("article-title").textContent = heading;
       document.getElementById("article-crumb").textContent = heading;
       document.getElementById("article-category").textContent = decode(data.category);
-      document.getElementById("article-year").textContent = String(data.date).slice(-4);
-      document.getElementById("article-date").textContent = data.date;
       const cover = document.getElementById("article-cover");
       cover.src = data.image;
       cover.alt = heading;
@@ -65,7 +63,7 @@ document.addEventListener("DOMContentLoaded", () => {
         const copy = document.createElement("span");
         copy.className = "blog-article-related-copy";
         const metaLine = document.createElement("small");
-        metaLine.textContent = decode(item.category) + " · " + item.date;
+        metaLine.textContent = decode(item.category);
         const name = document.createElement("strong");
         name.textContent = decode(item.heading);
         copy.append(metaLine, name);
